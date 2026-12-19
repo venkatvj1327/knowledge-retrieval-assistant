@@ -1,0 +1,33 @@
+bash demo/fallback.sh
+== inject: none
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3194.46it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 3073.62it/s]
+[v2 | role=agent | generator=stub | model=anthropic/claude-sonnet-5.5 | route=complex-query | score=rerank | 15783.7 ms]
+
+== inject: retriever_timeout
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 3212.63it/s]
+[v2 | role=agent | generator=stub | model=anthropic/claude-sonnet-5.5 | route=complex-query | score=rerank | 14058.4 ms]
+Fallbacks used: ['retriever:TimeoutError->bm25']
+
+== inject: reranker_error
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3148.03it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[v2 | role=agent | generator=stub | model=anthropic/claude-sonnet-5.5 | route=complex-query | score=fused | 8013.0 ms]
+Fallbacks used: ['rerank:RuntimeError->fused order']
+
+== inject: generator_timeout
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3288.85it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 3316.49it/s]
+[v2 | role=agent | generator=stub | model=anthropic/claude-haiku-5.5 | route=complex-query | score=rerank | 15173.4 ms]
+Fallbacks used: ['generate:anthropic/claude-sonnet-5.5:TimeoutError']
+
+== inject: generator_error
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3410.49it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 3083.65it/s]
+[v2 | role=agent | generator=stub | model=extractive | route=complex-query | score=rerank | 14894.4 ms]
+Fallbacks used: ['generate:anthropic/claude-sonnet-5.5:RuntimeError', 'generate:anthropic/claude-haiku-5.5:RuntimeError', 'generate:extractive']
+

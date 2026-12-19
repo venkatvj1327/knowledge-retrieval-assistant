@@ -1,0 +1,28 @@
+# v2: hybrid retrieval (BM25 + dense, RRF) + cross-encoder re-rank + refusal threshold on re-rank score.
+name: v2
+retrieval: hybrid
+rerank: true
+dense_model: bge-base-en-v1.5
+chunking: structure
+top_n: 20
+fuse_pool: 20
+authority_slot: true
+per_type_pool: 6        # top-6 per source type (manual, wiki, ticket) before re-rank
+top_k: 5
+dense_min: 0.55          # used only if the re-ranker fails (fallback)
+rerank_min: 0.5          # refusal threshold on re-rank score (threshold sweep: best behaviour accuracy)
+context_budget_words: 300
+reserved_share: 0.4
+stale_after_days: 730
+reference_date: "2026-12-12"
+generation:
+  timeout_s: 6
+  max_tokens: 400
+  temperature: 0.0
+router:
+  cost_ceiling_units: 100000
+  exact_score_min: 0.0
+defenses:
+  sanitize: true
+  citation_check: true
+  conflict_notes: true

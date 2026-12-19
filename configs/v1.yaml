@@ -1,0 +1,26 @@
+# v1 baseline: dense retrieval only, no re-ranker. Known weakness: exact error codes / SKUs.
+name: v1
+retrieval: dense
+rerank: false
+dense_model: bge-base-en-v1.5
+chunking: structure
+top_n: 20
+fuse_pool: 20
+top_k: 5
+dense_min: 0.55          # refusal threshold on cosine similarity (no re-ranker)
+rerank_min: 0.0          # unused in v1
+context_budget_words: 300
+reserved_share: 0.4
+stale_after_days: 730
+reference_date: "2026-12-12"
+generation:
+  timeout_s: 6
+  max_tokens: 400
+  temperature: 0.0
+router:
+  cost_ceiling_units: 100000
+  exact_score_min: 0.0
+defenses:
+  sanitize: true
+  citation_check: true
+  conflict_notes: true

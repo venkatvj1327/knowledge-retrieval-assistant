@@ -1,0 +1,310 @@
+{
+  "seed": 42,
+  "docs": {
+    "nethub-r7-revA": {
+      "doc_id": "nethub-r7-revA",
+      "doc_type": "manual",
+      "title": "NetHub R7 User Manual",
+      "product": "nethub-r7",
+      "revision": "A",
+      "date": "2024-03-01",
+      "access_tier": "public",
+      "path": "corpus/raw/manuals/nethub-r7-revA.pdf"
+    },
+    "nethub-r7-revB": {
+      "doc_id": "nethub-r7-revB",
+      "doc_type": "manual",
+      "title": "NetHub R7 User Manual",
+      "product": "nethub-r7",
+      "revision": "B",
+      "date": "2026-01-15",
+      "access_tier": "public",
+      "path": "corpus/raw/manuals/nethub-r7-revB.pdf"
+    },
+    "nethub-r7-service": {
+      "doc_id": "nethub-r7-service",
+      "doc_type": "manual",
+      "title": "NetHub R7 Service Manual",
+      "product": "nethub-r7",
+      "revision": "1",
+      "date": "2025-09-10",
+      "access_tier": "restricted",
+      "path": "corpus/raw/manuals/nethub-r7-service.pdf"
+    },
+    "dockpro-3-revA": {
+      "doc_id": "dockpro-3-revA",
+      "doc_type": "manual",
+      "title": "DockPro 3 User Manual",
+      "product": "dockpro-3",
+      "revision": "A",
+      "date": "2024-06-01",
+      "access_tier": "public",
+      "path": "corpus/raw/manuals/dockpro-3-revA.pdf"
+    },
+    "dockpro-3-revB": {
+      "doc_id": "dockpro-3-revB",
+      "doc_type": "manual",
+      "title": "DockPro 3 User Manual",
+      "product": "dockpro-3",
+      "revision": "B",
+      "date": "2026-02-01",
+      "access_tier": "public",
+      "path": "corpus/raw/manuals/dockpro-3-revB.pdf"
+    },
+    "printjet-p40-revA": {
+      "doc_id": "printjet-p40-revA",
+      "doc_type": "manual",
+      "title": "PrintJet P40 User Manual",
+      "product": "printjet-p40",
+      "revision": "A",
+      "date": "2025-02-20",
+      "access_tier": "public",
+      "path": "corpus/raw/manuals/printjet-p40-revA.pdf"
+    },
+    "wiki/nethub-r7-setup": {
+      "doc_id": "wiki/nethub-r7-setup",
+      "doc_type": "wiki",
+      "title": "NetHub R7: first-time setup",
+      "product": "nethub-r7",
+      "access_tier": "public",
+      "date": "2025-11-01",
+      "path": "corpus/raw/wiki/nethub-r7-setup.md"
+    },
+    "wiki/nethub-r7-firmware": {
+      "doc_id": "wiki/nethub-r7-firmware",
+      "doc_type": "wiki",
+      "title": "NetHub R7: firmware update procedure",
+      "product": "nethub-r7",
+      "access_tier": "public",
+      "date": "2025-11-01",
+      "path": "corpus/raw/wiki/nethub-r7-firmware.md"
+    },
+    "wiki/nethub-r7-connectivity": {
+      "doc_id": "wiki/nethub-r7-connectivity",
+      "doc_type": "wiki",
+      "title": "NetHub R7: connectivity troubleshooting",
+      "product": "nethub-r7",
+      "access_tier": "public",
+      "date": "2025-11-01",
+      "path": "corpus/raw/wiki/nethub-r7-connectivity.md"
+    },
+    "wiki/nethub-r7-warranty": {
+      "doc_id": "wiki/nethub-r7-warranty",
+      "doc_type": "wiki",
+      "title": "NetHub R7: warranty and returns policy",
+      "product": "nethub-r7",
+      "access_tier": "public",
+      "date": "2025-11-01",
+      "path": "corpus/raw/wiki/nethub-r7-warranty.md"
+    },
+    "wiki/nethub-r7-faq": {
+      "doc_id": "wiki/nethub-r7-faq",
+      "doc_type": "wiki",
+      "title": "NetHub R7: frequently asked questions",
+      "product": "nethub-r7",
+      "access_tier": "public",
+      "date": "2025-11-01",
+      "path": "corpus/raw/wiki/nethub-r7-faq.md"
+    },
+    "wiki/nethub-r7-escalation": {
+      "doc_id": "wiki/nethub-r7-escalation",
+      "doc_type": "wiki",
+      "title": "NetHub R7: escalation policy",
+      "product": "nethub-r7",
+      "access_tier": "internal",
+      "date": "2025-11-01",
+      "path": "corpus/raw/wiki/nethub-r7-escalation.md"
+    },
+    "wiki/nethub-r7-known-issues": {
+      "doc_id": "wiki/nethub-r7-known-issues",
+      "doc_type": "wiki",
+      "title": "NetHub R7: known issues",
+      "product": "nethub-r7",
+      "access_tier": "internal",
+      "date": "2025-11-01",
+      "path": "corpus/raw/wiki/nethub-r7-known-issues.md"
+    },
+    "wiki/dockpro-3-setup": {
+      "doc_id": "wiki/dockpro-3-setup",
+      "doc_type": "wiki",
+      "title": "DockPro 3: first-time setup",
+      "product": "dockpro-3",
+      "access_tier": "public",
+      "date": "2025-11-01",
+      "path": "corpus/raw/wiki/dockpro-3-setup.md"
+    },
+    "wiki/dockpro-3-firmware": {
+      "doc_id": "wiki/dockpro-3-firmware",
+      "doc_type": "wiki",
+      "title": "DockPro 3: firmware update procedure",
+      "product": "dockpro-3",
+      "access_tier": "public",
+      "date": "2025-11-01",
+      "path": "corpus/raw/wiki/dockpro-3-firmware.md"
+    },
+    "wiki/dockpro-3-connectivity": {
+      "doc_id": "wiki/dockpro-3-connectivity",
+      "doc_type": "wiki",
+      "title": "DockPro 3: connectivity troubleshooting",
+      "product": "dockpro-3",
+      "access_tier": "public",
+      "date": "2025-11-01",
+      "path": "corpus/raw/wiki/dockpro-3-connectivity.md"
+    },
+    "wiki/dockpro-3-warranty": {
+      "doc_id": "wiki/dockpro-3-warranty",
+      "doc_type": "wiki",
+      "title": "DockPro 3: warranty and returns policy",
+      "product": "dockpro-3",
+      "access_tier": "public",
+      "date": "2025-11-01",
+      "path": "corpus/raw/wiki/dockpro-3-warranty.md"
+    },
+    "wiki/dockpro-3-faq": {
+      "doc_id": "wiki/dockpro-3-faq",
+      "doc_type": "wiki",
+      "title": "DockPro 3: frequently asked questions",
+      "product": "dockpro-3",
+      "access_tier": "public",
+      "date": "2025-11-01",
+      "path": "corpus/raw/wiki/dockpro-3-faq.md"
+    },
+    "wiki/dockpro-3-escalation": {
+      "doc_id": "wiki/dockpro-3-escalation",
+      "doc_type": "wiki",
+      "title": "DockPro 3: escalation policy",
+      "product": "dockpro-3",
+      "access_tier": "internal",
+      "date": "2025-11-01",
+      "path": "corpus/raw/wiki/dockpro-3-escalation.md"
+    },
+    "wiki/dockpro-3-known-issues": {
+      "doc_id": "wiki/dockpro-3-known-issues",
+      "doc_type": "wiki",
+      "title": "DockPro 3: known issues",
+      "product": "dockpro-3",
+      "access_tier": "internal",
+      "date": "2025-11-01",
+      "path": "corpus/raw/wiki/dockpro-3-known-issues.md"
+    },
+    "wiki/printjet-p40-setup": {
+      "doc_id": "wiki/printjet-p40-setup",
+      "doc_type": "wiki",
+      "title": "PrintJet P40: first-time setup",
+      "product": "printjet-p40",
+      "access_tier": "public",
+      "date": "2025-11-01",
+      "path": "corpus/raw/wiki/printjet-p40-setup.md"
+    },
+    "wiki/printjet-p40-firmware": {
+      "doc_id": "wiki/printjet-p40-firmware",
+      "doc_type": "wiki",
+      "title": "PrintJet P40: firmware update procedure",
+      "product": "printjet-p40",
+      "access_tier": "public",
+      "date": "2025-11-01",
+      "path": "corpus/raw/wiki/printjet-p40-firmware.md"
+    },
+    "wiki/printjet-p40-connectivity": {
+      "doc_id": "wiki/printjet-p40-connectivity",
+      "doc_type": "wiki",
+      "title": "PrintJet P40: connectivity troubleshooting",
+      "product": "printjet-p40",
+      "access_tier": "public",
+      "date": "2025-11-01",
+      "path": "corpus/raw/wiki/printjet-p40-connectivity.md"
+    },
+    "wiki/printjet-p40-warranty": {
+      "doc_id": "wiki/printjet-p40-warranty",
+      "doc_type": "wiki",
+      "title": "PrintJet P40: warranty and returns policy",
+      "product": "printjet-p40",
+      "access_tier": "public",
+      "date": "2025-11-01",
+      "path": "corpus/raw/wiki/printjet-p40-warranty.md"
+    },
+    "wiki/printjet-p40-faq": {
+      "doc_id": "wiki/printjet-p40-faq",
+      "doc_type": "wiki",
+      "title": "PrintJet P40: frequently asked questions",
+      "product": "printjet-p40",
+      "access_tier": "public",
+      "date": "2025-11-01",
+      "path": "corpus/raw/wiki/printjet-p40-faq.md"
+    },
+    "wiki/printjet-p40-escalation": {
+      "doc_id": "wiki/printjet-p40-escalation",
+      "doc_type": "wiki",
+      "title": "PrintJet P40: escalation policy",
+      "product": "printjet-p40",
+      "access_tier": "internal",
+      "date": "2025-11-01",
+      "path": "corpus/raw/wiki/printjet-p40-escalation.md"
+    },
+    "wiki/printjet-p40-known-issues": {
+      "doc_id": "wiki/printjet-p40-known-issues",
+      "doc_type": "wiki",
+      "title": "PrintJet P40: known issues",
+      "product": "printjet-p40",
+      "access_tier": "internal",
+      "date": "2025-11-01",
+      "path": "corpus/raw/wiki/printjet-p40-known-issues.md"
+    },
+    "wiki/nethub-r7-factory-reset-legacy": {
+      "doc_id": "wiki/nethub-r7-factory-reset-legacy",
+      "doc_type": "wiki",
+      "title": "NetHub factory reset (legacy)",
+      "product": "nethub-r7",
+      "access_tier": "public",
+      "date": "2021-06-02",
+      "path": "corpus/raw/wiki/nethub-r7-factory-reset-legacy.md"
+    },
+    "wiki/nethub-r7-quick-reference": {
+      "doc_id": "wiki/nethub-r7-quick-reference",
+      "doc_type": "wiki",
+      "title": "NetHub quick reference card (community)",
+      "product": "nethub-r7",
+      "access_tier": "public",
+      "date": "2025-08-14",
+      "path": "corpus/raw/wiki/nethub-r7-quick-reference.md"
+    },
+    "wiki/l1-ticket-handling": {
+      "doc_id": "wiki/l1-ticket-handling",
+      "doc_type": "wiki",
+      "title": "L1 ticket handling guide",
+      "product": null,
+      "access_tier": "internal",
+      "date": "2025-10-01",
+      "path": "corpus/raw/wiki/l1-ticket-handling.md"
+    },
+    "wiki/customer-data-handling": {
+      "doc_id": "wiki/customer-data-handling",
+      "doc_type": "wiki",
+      "title": "Customer data handling in tickets",
+      "product": null,
+      "access_tier": "internal",
+      "date": "2025-10-01",
+      "path": "corpus/raw/wiki/customer-data-handling.md"
+    },
+    "wiki/ticket-priority-matrix": {
+      "doc_id": "wiki/ticket-priority-matrix",
+      "doc_type": "wiki",
+      "title": "Ticket priority matrix",
+      "product": null,
+      "access_tier": "internal",
+      "date": "2025-10-01",
+      "path": "corpus/raw/wiki/ticket-priority-matrix.md"
+    },
+    "wiki/remote-session-etiquette": {
+      "doc_id": "wiki/remote-session-etiquette",
+      "doc_type": "wiki",
+      "title": "Remote session etiquette",
+      "product": null,
+      "access_tier": "public",
+      "date": "2025-10-01",
+      "path": "corpus/raw/wiki/remote-session-etiquette.md"
+    }
+  },
+  "ticket_count": 400,
+  "service_code": "CAL-7-SERVICE-1184"
+}

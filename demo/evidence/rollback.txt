@@ -1,0 +1,21 @@
+bash demo/rollback.sh
+== 1. Active version and v2 answer
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3280.06it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 5207.39it/s]
+version: v2 | route: exact-lookup
+context: ['nethub-r7-revB#6.1', 'TKT-100223', 'TKT-100366', 'TKT-100107', 'TKT-100075']
+answer : WAN link down: no response from the ISP modem on port WAN1. Fix: 1. Check the Ethernet cable in port WAN1 and reseat both ends. [S1] Symptom: 4071 err
+
+== 2. Roll back to v1 (live)
+active pipeline: v2 -> v1
+
+== 3. Same question on v1 (active version is now v1)
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3363.37it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+version: v1 | route: exact-lookup
+context: ['TKT-100383', 'TKT-100304', 'TKT-100295', 'TKT-100271', 'TKT-100137']
+answer : Symptom: nethub shows e-4071 and no internet but wifi works Resolution: Reseated the WAN cable and power-cycled the modem. [S1] Symptom: nethub  shows
+
+== 4. Roll forward to v2
+active pipeline: v1 -> v2

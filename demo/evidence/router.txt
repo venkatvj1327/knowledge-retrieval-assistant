@@ -1,0 +1,28 @@
+.venv/bin/python -m app.cli route-batch demo/router_batch.jsonl --pipeline v2 --budget 12
+ # role     route rule        model                   ms  question
+--------------------------------------------------------------------------------------------------------------
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3452.13it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 3075.90it/s]
+ 1 agent    exact-lookup      anthropic/claude-haiku-5.5 16700.2  What does error E-4071 mean on the NetHub R7?
+ 2 agent    simple-default    anthropic/claude-haiku-5.5  3067.9  What is the returns window for the PrintJet P40?
+ 3 agent    risk-or-conflict  anthropic/claude-sonnet-5.5  4257.5  My DockPro 3 shows E-2210 and the laptop will not charge. Wh
+ 4 agent    risk-or-conflict  anthropic/claude-sonnet-5.5  4175.1  How do I update the firmware on the DockPro 3?
+ 5 agent    risk-or-conflict  anthropic/claude-sonnet-5.5  3253.0  How long do I hold the factory reset button on the NetHub R7
+ 6 agent    cost-ceiling      anthropic/claude-haiku-5.5  6199.1  Has anyone fixed E-6120 on a PrintJet before, and what was t
+ 7 agent    cost-ceiling      anthropic/claude-haiku-5.5  5419.3  How many LAN ports does the NetHub R7 have?
+ 8 customer cost-ceiling      anthropic/claude-haiku-5.5  4401.0  How long is the DockPro 3 covered under warranty?
+ 9 customer cost-ceiling      anthropic/claude-haiku-5.5  4500.6  Should I ask permission before I take control of a customer'
+10 agent    cost-ceiling      anthropic/claude-haiku-5.5  7404.2  What does E-4102 mean and how do I fix it on the NetHub R7?
+11 agent    cost-ceiling      anthropic/claude-haiku-5.5  2804.2  Which priority is a device that is down for a whole site?
+12 agent    cost-ceiling      anthropic/claude-haiku-5.5  4032.0  How much power does the DockPro 3 deliver over USB-C?
+13 agent    cost-ceiling      anthropic/claude-haiku-5.5  3648.6  What does E-6555 mean on the PrintJet P40?
+14 agent    cost-ceiling      anthropic/claude-haiku-5.5  3296.9  How do I set up the NetHub R7 for the first time?
+15 agent    cost-ceiling      anthropic/claude-haiku-5.5  3648.4  Is E-2210 on the DockPro 3 a display problem or a power prob
+16 agent    cost-ceiling      anthropic/claude-haiku-5.5  2675.1  How fast does the PrintJet P40 print?
+17 agent    cost-ceiling      anthropic/claude-haiku-5.5  3132.5  Can I paste a customer's address into the ticket text?
+18 customer cost-ceiling      anthropic/claude-haiku-5.5  2388.0  What is the battery life of the NetHub R7?
+19 agent    no-source         none                2354.0  What does E-4190 mean and what should I do if it keeps happe
+20 agent    cost-ceiling      anthropic/claude-haiku-5.5  4971.2  When should I escalate a NetHub ticket to L2?
+
+cost units spent: 25 (ceiling 12)
